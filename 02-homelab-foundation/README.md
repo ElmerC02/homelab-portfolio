@@ -18,11 +18,13 @@ The first instinct is a spreadsheet of IPs and passwords, which is exactly what 
                             │
         ┌───────────────────┴─────────────────────┐
    pi01 (Raspberry Pi 4, always on)        pve01 (Proxmox, "workshop", often off)
-    ├── Nginx Proxy Manager                  ├── Home Assistant VM
+    ├── Nginx Proxy Manager                  ├── Home Assistant VM*
     │     wildcard Let's Encrypt cert        ├── Docker LXC (experiments)
     ├── Homepage dashboard                   └── Windows AD lab (see 01)
     └── Uptime Kuma monitoring
 ```
+
+\*Home Assistant has since moved to pi01 so the smart home stays up when the server is off. See [03 · Living Room Hub](../03-living-room-hub/).
 
 Every web UI is reached at `https://<service>.lab.<my-domain>`. Local DNS sends all of those names to the proxy on pi01, and the proxy forwards each one to the right machine and port.
 
