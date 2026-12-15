@@ -7,7 +7,11 @@ This is my collection of passion projects. Meant to better my knowledge of techn
 | Project | Status | Skills Demonstrated |
 | --- | --- | --- |
 | [Active Directory Lab](01-active-directory-lab/) | In progress | Active Directory, DNS, DHCP, Group Policy, Windows Server 2025, Windows 11, Proxmox, VLANs · coming: Entra ID, Intune, Autopilot |
+| [Homelab Foundation](02-homelab-foundation/) | Phases 1–2 done | DNS, TLS / Let's Encrypt (DNS-01 wildcard), Cloudflare, Nginx Proxy Manager, Docker Compose, Uptime Kuma, Proxmox API, Raspberry Pi, Git |
 
 # Projects
 ## [Active Directory Lab](01-active-directory-lab/)
 A small company's Windows environment built from scratch in my homelab: a Windows Server 2025 domain controller (AD DS, DNS, DHCP) on an isolated VLAN, domain-joined Windows 11 clients, OUs and Group Policy, and next, cloud management with Entra ID and Intune.
+
+## [Homelab Foundation](02-homelab-foundation/)
+The base layer of my homelab, rebuilt the way an IT team would do it: a DNS name for every device, trusted HTTPS for every web app through a reverse proxy and a wildcard Let's Encrypt certificate, monitoring with Uptime Kuma, and the always-on services moved to a Raspberry Pi so they survive the main server being off. All the configs are kept in Git with the secrets left out.
